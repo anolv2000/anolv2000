@@ -6,7 +6,7 @@ I've spent more than ten years working with databases: SQL Server, Azure SQL, Or
 
 I currently work as a SQL Server Database Administrator II and Computer Security Specialist at the Regional Network Enterprise Center at Fort Campbell, Kentucky. Before that I served in the U.S. Army (2019–2023). I'm also working on a doctorate in Computer Science with a concentration in Artificial Intelligence at Westcliff University. I speak English and French.
 
-## LEPUS
+## [LEPUS](https://github.com/anolv2000/lepus)
 
 It's a management system for a commercial rabbit farm in Bénin, and it has been running the farm's daily operations since October 2026: breeding, health, feed stock, slaughter, sales, payroll and reporting.
 
