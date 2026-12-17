@@ -8,7 +8,7 @@ I currently work as a SQL Server Database Administrator II and Computer Security
 
 ## LEPUS
 
-LEPUS is the largest thing I've built on my own. It's a management system for a commercial rabbit farm in Bénin, and it has been running the farm's daily operations since October 2026: breeding, health, feed stock, slaughter, sales, payroll and reporting.
+It's a management system for a commercial rabbit farm in Bénin, and it has been running the farm's daily operations since October 2026: breeding, health, feed stock, slaughter, sales, payroll and reporting.
 
 I designed the data model (50 tables, 28 views) in PostgreSQL on Supabase, wrote the business logic as 70 transactional SQL functions, and secured it with row-level security across 7 roles. The farm's history came from Google Sheets and AppSheet, so I wrote the import scripts and reconciliation checks to move it over. A scheduled job checks the data every day and raises alerts. Around 600 automated checks cover the database, and the app is written in Flutter.
 
