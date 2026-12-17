@@ -41,4 +41,4 @@ Outside work, I practice end-to-end pipelines on public datasets (currently the 
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/cyran-aizan-allagbe/)
+[LinkedIn](https://www.linkedin.com/in/cyran-aizan-allagbe/) · [Email](mailto:anolv2000@gmail.com)
