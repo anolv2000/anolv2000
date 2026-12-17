@@ -38,3 +38,7 @@ Outside work, I practice end-to-end pipelines on public datasets (currently the 
 - Microsoft Certified: Windows Server Hybrid Administrator Associate
 - CompTIA Security+
 - Cisco CCNA
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/cyran-aizan-allagbe/)
